@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+.env
+
+# Data and Research
+research/data/
+research/data_analysis/
+research/paper/
+runs/
+*.pt
+*.onnx
+*.engine
+*.trt
+
+# VS Code / OS
+.vscode/
+.DS_Store
+.agent/
+.gemini/
+
+# System
+tmp/
