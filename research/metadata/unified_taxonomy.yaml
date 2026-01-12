@@ -1,0 +1,226 @@
+nc: 100
+names:
+- aloogobi
+- aloomasala
+- aloomethi
+- aloomutter
+- alooparatha
+- amritsarikulcha
+- andacurry
+- balushahi
+- bananachips
+- besanladdu
+- bhatura
+- bhindimasala
+- biryani
+- boondiladdu
+- chaas
+- chai
+- chanamasala
+- chapati
+- chickenpizza
+- chickentikka
+- chickenwings
+- chikki
+- chivda
+- chole
+- cholebhature
+- coconutchutney
+- dabeli
+- dal
+- dalkhichdi
+- dhokla
+- dosa
+- dumaloo
+- falooda
+- fishcurry
+- gajarkahalwa
+- garlicbread
+- garlicnaan
+- ghevar
+- greenchutney
+- grilledsandwich
+- gujhia
+- gulabjamun
+- harabharakabab
+- idiyappam
+- idli
+- jalebi
+- kajukatli
+- kebab
+- khakhra
+- kheer
+- khichdi
+- kulfi
+- lassi
+- margheritapizza
+- masaladosa
+- masalapapad
+- meduvada
+- misalpav
+- modak
+- moongdalhalwa
+- murukku
+- muttoncurry
+- mysorepak
+- navratankorma
+- neerdosa
+- omelette
+- onionpakoda
+- palakpaneer
+- paneermasala
+- paneerpizza
+- panipuri
+- paniyaram
+- papdichaat
+- patrode
+- pavbhaji
+- pepperonipizza
+- phirni
+- plainrice
+- poha
+- pongal
+- puribhaji
+- rajmachawal
+- rajmacurry
+- rasgulla
+- rasmalai
+- ravadosa
+- sabudanakhichdi
+- sabudanavada
+- samosa
+- seekhkebab
+- setdosa
+- sevpuri
+- shahipaneer
+- solkadhi
+- steamedmomo
+- thali
+- thukpa
+- uttapam
+- vadapav
+- whiterice
+mapping:
+  IndianFoodNet:
+    0: aloogobi
+    1: aloomasala
+    2: bhatura
+    3: bhindimasala
+    4: biryani
+    5: chai
+    6: chole
+    7: coconutchutney
+    8: dal
+    9: dosa
+    10: dumaloo
+    11: fishcurry
+    12: ghevar
+    13: greenchutney
+    14: gulabjamun
+    15: idli
+    16: jalebi
+    17: kebab
+    18: kheer
+    19: kulfi
+    20: lassi
+    21: muttoncurry
+    22: onionpakoda
+    23: palakpaneer
+    24: poha
+    25: rajmacurry
+    26: rasmalai
+    27: samosa
+    28: shahipaneer
+    29: whiterice
+  indianfood10:
+    0: alooparatha
+    1: rasgulla
+    2: biryani
+    3: chickentikka
+    4: palakpaneer
+    5: poha
+    6: khichdi
+    7: omelette
+    8: plainrice
+    9: chapati
+  Khana:
+    vada pav: vadapav
+    murukku: murukku
+    jalebi: jalebi
+    biryani: biryani
+    misal pav: misalpav
+    mysore pak: mysorepak
+    masala papad: masalapapad
+    poha: poha
+    grilled sandwich: grilledsandwich
+    samosa: samosa
+    rava dosa: ravadosa
+    balushahi: balushahi
+    bhindi masala: bhindimasala
+    chapati: chapati
+    paniyaram: paniyaram
+    banana chips: bananachips
+    idiyappam: idiyappam
+    kheer: kheer
+    falooda: falooda
+    uttapam: uttapam
+    chivda: chivda
+    aloo gobi: aloogobi
+    aloo mutter: aloomutter
+    papdi chaat: papdichaat
+    solkadhi: solkadhi
+    gujhia: gujhia
+    chana masala: chanamasala
+    moong dal halwa: moongdalhalwa
+    garlic naan: garlicnaan
+    besan laddu: besanladdu
+    kulfi: kulfi
+    chikki: chikki
+    chole bhature: cholebhature
+    masala dosa: masaladosa
+    aloo paratha: alooparatha
+    anda curry: andacurry
+    rajma chawal: rajmachawal
+    phirni: phirni
+    hara bhara kabab: harabharakabab
+    garlic bread: garlicbread
+    seekh kebab: seekhkebab
+    medu vada: meduvada
+    boondi laddu: boondiladdu
+    dal khichdi: dalkhichdi
+    navratan korma: navratankorma
+    margherita pizza: margheritapizza
+    pani puri: panipuri
+    dhokla: dhokla
+    fish curry: fishcurry
+    kaju katli: kajukatli
+    idli: idli
+    chicken pizza: chickenpizza
+    onion pakoda: onionpakoda
+    rasgulla: rasgulla
+    chaas: chaas
+    sabudana khichdi: sabudanakhichdi
+    steamed momo: steamedmomo
+    chicken wings: chickenwings
+    paneer pizza: paneerpizza
+    gulab jamun: gulabjamun
+    puri bhaji: puribhaji
+    aloo methi: aloomethi
+    ghevar: ghevar
+    thukpa: thukpa
+    patrode: patrode
+    set dosa: setdosa
+    khakhra: khakhra
+    sev puri: sevpuri
+    pav bhaji: pavbhaji
+    palak paneer: palakpaneer
+    sabudana vada: sabudanavada
+    pongal: pongal
+    modak: modak
+    amritsari kulcha: amritsarikulcha
+    gajar ka halwa: gajarkahalwa
+    paneer masala: paneermasala
+    thali: thali
+    neer dosa: neerdosa
+    pepperoni pizza: pepperonipizza
+    dabeli: dabeli

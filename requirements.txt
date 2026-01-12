@@ -1,0 +1,22 @@
+# Machine Learning & Utils
+torch
+torchvision
+ultralytics
+transformers
+pandas
+numpy
+matplotlib
+seaborn
+jupyterlab
+
+# API & Backend
+fastapi
+uvicorn
+python-multipart
+
+# Data Processing
+opencv-python
+pillow
+scikit-learn
+tqdm
+datasets
